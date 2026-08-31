@@ -21,4 +21,4 @@ come back in ten years
 <img src="https://ella.janitorai.com/media-approved/qXXT-6o0u0JAqmMlKsfHE.webp?width=600" alt="App Screenshot" width="500">
 </p>
 
-slash joke I'll probably work on this soon
+I really like cars... the Nissan Skyline GT-R is probably one of my favs..
